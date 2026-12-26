@@ -1011,7 +1011,7 @@ some of the following:
   want to evaluate the function ~get-buffer-create~ or its more strict
   ~get-buffer~ alternative. If you need to clear the contents of an
   existing buffer, you might use the ~with-current-buffer~ macro to
-  temporarily switch to the buffer you are targetting and then either
+  temporarily switch to the buffer you are targeting and then either
   call the function ~erase-buffer~ to delete everything or limit the
   deletion to the range between two buffer positions with
   ~delete-region~. Finally, the functions ~display-buffer~ or
@@ -1137,7 +1137,7 @@ Actually test this. Use {{{kbd(C-x b)}}} (~switch-to-buffer~), type in
 some random characters that do not match an existing buffer, and then
 press {{{kbd(RET)}}} to visit that new buffer. It runs ~fundamental-mode~,
 meaning that no special "fontification" is in effect and, thus,
-~my-add-properties~ will work as intented ([[#h:what-are-major-and-minor-modes][What are major and minor modes]]).
+~my-add-properties~ will work as intended ([[#h:what-are-major-and-minor-modes][What are major and minor modes]]).
 Now paste this snippet of text:
 
 #+begin_src fundamental
@@ -3064,7 +3064,7 @@ only if all the bindings are non-~nil~:
 #+findex: when-let*
 The ~when-let*~ is the same as ~when~, meaning that it has no "else"
 logic. If one of its bindings is ~nil~, then the whole ~when-let*~
-returns ~nil~ immeditately.
+returns ~nil~ immediately.
 
 #+cindex: The if-let* and when-let* bindings have an implicit AND logic
 The bindings of both ~if-let*~ and ~when-let*~ have an implied ~and~

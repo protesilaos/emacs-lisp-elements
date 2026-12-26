@@ -68,7 +68,7 @@ Git repository: @uref{https://github.com/protesilaos/emacs-lisp-elements}
 * Evaluate Emacs Lisp::
 * Introspecting Emacs::
 * Side effect and return value::
-* Symbols, balanced expressions, and quoting: Symbols balanced expressions and quoting. 
+* Symbols, balanced expressions, and quoting: Symbols balanced expressions and quoting.
 * Buffers as data::
 * Text has its own properties::
 * Add metadata to symbols::
@@ -78,8 +78,8 @@ Git repository: @uref{https://github.com/protesilaos/emacs-lisp-elements}
 * Evaluation inside of a macro or special form::
 * Mapping over a list of elements::
 * The match data of the last search::
-* Switching to another buffer, window, or narrowed state: Switching to another buffer window or narrowed state. 
-* Basic control flow with @code{if}, @code{cond}, and others: Basic control flow with @code{if} @code{cond} and others. 
+* Switching to another buffer, window, or narrowed state: Switching to another buffer window or narrowed state.
+* Basic control flow with @code{if}, @code{cond}, and others: Basic control flow with @code{if} @code{cond} and others.
 * Control flow with @code{if-let*} and friends::
 * Autoloading symbols::
 * Pattern match with @code{pcase} and related::
@@ -1096,7 +1096,7 @@ product is on display. Depending on how you go about it, you will
 want to evaluate the function @code{get-buffer-create} or its more strict
 @code{get-buffer} alternative. If you need to clear the contents of an
 existing buffer, you might use the @code{with-current-buffer} macro to
-temporarily switch to the buffer you are targetting and then either
+temporarily switch to the buffer you are targeting and then either
 call the function @code{erase-buffer} to delete everything or limit the
 deletion to the range between two buffer positions with
 @code{delete-region}. Finally, the functions @code{display-buffer} or
@@ -1224,7 +1224,7 @@ Actually test this. Use @kbd{C-x b} (@code{switch-to-buffer}), type in
 some random characters that do not match an existing buffer, and then
 press @kbd{RET} to visit that new buffer. It runs @code{fundamental-mode},
 meaning that no special ``fontification'' is in effect and, thus,
-@code{my-add-properties} will work as intented (@ref{What are major and minor modes}).
+@code{my-add-properties} will work as intended (@ref{What are major and minor modes}).
 Now paste this snippet of text:
 
 @example
@@ -3143,7 +3143,7 @@ only if all the bindings are non-@code{nil}:
 @findex when-let*
 The @code{when-let*} is the same as @code{when}, meaning that it has no ``else''
 logic. If one of its bindings is @code{nil}, then the whole @code{when-let*}
-returns @code{nil} immeditately.
+returns @code{nil} immediately.
 
 @cindex The if-let* and when-let* bindings have an implicit AND logic
 The bindings of both @code{if-let*} and @code{when-let*} have an implied @code{and}
